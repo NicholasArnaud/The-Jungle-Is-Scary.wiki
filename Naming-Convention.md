@@ -1,4 +1,4 @@
-## [Object Naming Link](https://wiki.unrealengine.com/Assets_Naming_Convention)
+## [Object Naming](https://wiki.unrealengine.com/Assets_Naming_Convention)
 * (Prefix_)AssetName(_Number)(_Suffix)
 * T_Rock_01_DP
 * "T" is Texture, "01" is object, "Rock" is object, "DP" is displacement
